@@ -1,39 +1,37 @@
-# **Sommaire**
 ***
+# Contenu
+Introduction
 
-## Contenu
-_Introduction_
+Contexte
 
-_Contexte_
+Genre
+***
+# Mécaniques du jeu
+Modes de jeu
 
-_Genre_
+Score
 
-## Mécaniques du jeu
-_Modes de jeu_
+Différents mouvements
 
-_Score_
+Différents ennemis
 
-_Différents mouvements_
+Déroulement du jeu
 
-_Différents ennemis_
+Éléments de gameplay
+***
+# Physique du jeu
+Mouvements
 
-_Déroulement du jeu_
+Physique général du jeu
 
-_Éléments de gameplay_
+Caractéristiques de l’IA
+***
+# Interface utilisateur
+***
+# Artworks 
+***
+# Sons et musique
+Effets sonores
 
-## Physique du jeu
-_Mouvements_
-
-_Physique général du jeu_
-
-_Caractéristiques de l’IA_
- 
-## Interface utilisateur
-
-## Artworks 
-
-## Sons et musique
-_Effets sonores_
-
-_Musique_
-
+Musique
+***
