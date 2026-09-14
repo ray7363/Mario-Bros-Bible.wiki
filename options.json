@@ -7,7 +7,10 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "1.-Home.md",
+      "2.-Sommaire.md",
+      "3.-Contenu.md",
+      "4.-Mécaniques-du-jeu.md"
     ]
   },
   "separator": "_",
