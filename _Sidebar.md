@@ -12,7 +12,7 @@
    * ### [Déroulement du jeu](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#d%C3%A9roulement-du-jeu)
    * ### [Éléments de gameplay](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#%C3%A9l%C3%A9ments-de-gameplay)
    * ### [Physique du jeu](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#physique-du-jeu)
-* ## [Interface utilisateur](https://github.com/ray7363/Mario-Bros-Bible/wiki/3.-Contenu)
+* ## [Interface Utilisateur](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur)
    * ### [Écran de Démarrage](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-d%C3%A9marrage)
    * ### [Écran de Tuto](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-tuto)
    * ### [Écran de Game Over](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-game-over)
