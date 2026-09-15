@@ -4,7 +4,7 @@
    * ### [Introduction](https://github.com/ray7363/Mario-Bros-Bible/wiki/3.-Contenu#introduction)
    * ### [Contexte](https://github.com/ray7363/Mario-Bros-Bible/wiki/3.-Contenu#contexte)
    * ### [Genre](https://github.com/ray7363/Mario-Bros-Bible/wiki/3.-Contenu#genre)
-* ## [Mécaniques du jeu](https://github.com/ray7363/Mario-Bros-Bible/wiki/3.-Contenu)
+* ## [Mécaniques du jeu](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu)
    * ### [Modes de jeu](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#modes-de-jeu)
    * ### [Score](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#score)
    * ### [Différents mouvements](https://github.com/ray7363/Mario-Bros-Bible/wiki/4.-M%C3%A9caniques-du-jeu#diff%C3%A9rents-mouvements)
