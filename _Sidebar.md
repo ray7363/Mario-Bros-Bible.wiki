@@ -16,6 +16,7 @@
    * ### [Écran de Démarrage](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-d%C3%A9marrage)
    * ### [Écran de Tuto](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-tuto)
    * ### [Écran de Game Over](https://github.com/ray7363/Mario-Bros-Bible/wiki/5.-Interface-Utilisateur#%C3%A9cran-de-game-over)
+* ## [Artworks](https://github.com/ray7363/Mario-Bros-Bible/wiki/6.-Artworks)
 * ## [Sons et Musique](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique)
    * ### [Effets sonores](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique#effets-sonores)
    * ### [Musique:](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique#musique)
