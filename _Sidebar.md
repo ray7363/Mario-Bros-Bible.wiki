@@ -20,4 +20,4 @@
 * ## [Sons et Musique](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique)
    * ### [Effets sonores](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique#effets-sonores)
    * ## [Musique:](https://github.com/ray7363/Mario-Bros-Bible/wiki/7.-Sons-et-Musique#musique)
-* ### [Upgrades & Mécanique:](https://github.com/ray7363/Mario-Bros-Bible/wiki/Upgrades-&-Mécanique)
+* ## [Upgrades & Mécanique:](https://github.com/ray7363/Mario-Bros-Bible/wiki/Upgrades-&-Mécanique)
