@@ -4,4 +4,5 @@ Le remplacement du Shellcreeper par un Hériss afin que les nouveaux joueurs aya
 ![alt](https://i.ibb.co/HLj8GJKB/image-2026-10-10-105624902.png)
 
 Ajout de la possibilité de rectifier la trajectoire de son saut dans la même veine que le jeu “Super Mario Bros”, dans le but de rendre le gameplay moins frustrant, moins punitif et gratifiant les réflexes du joueur.
+![alt](https://media.giphy.com/media/v8cnyIxWVSzUzJseAD/giphy.gif)
 
