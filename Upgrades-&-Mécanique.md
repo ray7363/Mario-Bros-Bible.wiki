@@ -7,6 +7,6 @@ Ajout de la possibilité de rectifier la trajectoire de son saut dans la même v
 ![alt](https://media.giphy.com/media/v8cnyIxWVSzUzJseAD/giphy.gif)
 
 # Nouvelle Mécanique:
-**Le Slide**
+**_Le Slide_**
 
 
