@@ -8,5 +8,6 @@ Ajout de la possibilité de rectifier la trajectoire de son saut dans la même v
 
 # Nouvelle Mécanique:
 **_Le Slide_**
+![alt](https://mario.wiki.gallery/images/thumb/3/3d/SMW_Mario_Sliding.jpg/250px-SMW_Mario_Sliding.jpg)
 
 
