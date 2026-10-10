@@ -16,11 +16,11 @@ Slide depuis l’arrière d’un ennemi permet de l’éliminer
 L’ajout d’un slide aux mouvements du joueur permettrai d’ajouter de la mobilité ainsi qu’une arme supplémentaire afin de pouvoir éliminer un ennemi sur la même plateforme que lui.
 Il faudrait appuyer sur les touches dans l’ordre suivants :
 
-saut
+**_Saut_**
 
-se placer derrière l’ennemi
+**_Se placer derrière l’ennemi_**
 
-slide en direction de l’ennemi
+**_Slide en direction de l’ennemi_**
 
 
 
