@@ -17,7 +17,7 @@ L’ajout d’un slide aux mouvements du joueur permettrai d’ajouter de la mob
 Il faudrait appuyer sur les touches dans l’ordre suivants :
 ![alt]saut
 ![alt]se placer derrière l’ennemi
-![alt]slide en direction de l’ennemi
+![alt](slide en direction de l’ennemi)
 
 
 
